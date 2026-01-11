@@ -1,0 +1,4 @@
+SŁOWA I POMYSŁY: minimalizm, biblioteka, tracking
+ELEMENTY: okładki książek, pasek postępu czytania, przypomnienia o zwrocie.
+DANE WEJŚCIOWE: Kategorie (Kryminał, Sci-Fi, Biografi, etc.), Status (Wypożyczona, Na półce)
+ŹRÓDŁA: Własna frustracja przy szukaniu książki na półce, sugestia od znajomego.

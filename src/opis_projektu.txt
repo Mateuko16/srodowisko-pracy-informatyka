@@ -1,0 +1,3 @@
+Projekt to prosta aplikacja webowa do zarządzania domową biblioteczką.
+Rozwiązuje problem kupowania tych samych książek dwa razy oraz ułatwia śledzenie pożyczonych egzemplarzy.
+Odbiorcami są mole książkowe i kolekcjonerzy. Główne funkcje: skaner kodów ISBN, status przeczytania, lista osób wypożyczających.

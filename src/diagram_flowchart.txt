@@ -1,0 +1,10 @@
+[ START ] --> [ Logowanie ]
+      |
+      v
+[ Lista Książek ] <--- [ Dodaj nową (Skanuj/Ręcznie) ]
+      |
+      v
+[ Szczegóły ] ----> [ Oznacz jako pożyczoną ] ----> [ Wybierz znajomego ]
+      |
+      v
+[ KONIEC ]
